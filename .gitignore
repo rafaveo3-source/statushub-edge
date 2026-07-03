@@ -35,3 +35,8 @@ har/
 
 # Raw data
 app/raw/*.json
+
+# Packaging
+*.egg-info/
+build/
+dist/
